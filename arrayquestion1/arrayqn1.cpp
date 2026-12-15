@@ -11,5 +11,9 @@ int main(){
     for(i=0;i<=4;i++){
         cout<<array[i]<<" ";
     }
+    cout<<'\n';
+    for(i=4;i>=0;i--){
+        cout<<array[i]<<" ";
+    }
     return 0;
 }
